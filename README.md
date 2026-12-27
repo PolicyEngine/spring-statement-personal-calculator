@@ -1,8 +1,10 @@
-# Spring Statement 2025 Personal Calculator
+# Spring Statement personal calculator (retired)
+
+The [Spring Statement 2026 page](https://policyengine.org/uk/spring-statement-2026) replaced this calculator in December 2026, and its old addresses forward there. The code stays here for reference: nothing deploys the backend any more.
+
+## The calculator as it was
 
 See how the Spring Statement policy changes affect your household's taxes and benefits compared to the Autumn Budget baseline.
-
-**Live:** [spring-statement-calculator.vercel.app](https://spring-statement-calculator.vercel.app)
 
 ## How it works
 
@@ -38,7 +40,6 @@ VITE_API_URL=http://localhost:5002 npm run dev
 ## Deployment
 
 - **Vercel** auto-deploys on push to `main`
-- **Modal** auto-deploys on push to `main` via GitHub Actions (requires `MODAL_TOKEN_ID` and `MODAL_TOKEN_SECRET` secrets)
 
 Manual deploy:
 
