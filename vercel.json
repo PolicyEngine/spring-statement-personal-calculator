@@ -1,4 +1,11 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
-  "framework": "nextjs"
+  "framework": "nextjs",
+  "redirects": [
+    {
+      "source": "/:path*",
+      "destination": "https://policyengine.org/uk/spring-statement-2026",
+      "permanent": false
+    }
+  ]
 }
